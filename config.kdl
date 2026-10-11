@@ -220,16 +220,13 @@ window-rule {
 window-rule { // mteo
       match app-id="spotify"
       opacity 0.87
-    }
+}
 
-window-rule { // mteo
+window-rule { // mteo Siempre transparent
       match is-active=false
-      // exepciones que siempre seran transparentes: 
       match app-id="ghostty"
-      // match app-id="Spotify"
-      // fin de las exepciones
       opacity 0.85
-    }
+}
 window-rule {
     match app-id=r#"^gnome-control-center$"#
     match app-id=r#"^pavucontrol$"#
