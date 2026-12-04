@@ -217,16 +217,7 @@ window-rule {
     clip-to-geometry true
 }
 
-window-rule { // mteo
-      match app-id="spotify"
-      opacity 0.87
-}
 
-window-rule { // mteo Siempre transparent
-      match is-active=false
-      match app-id="ghostty"
-      opacity 0.85
-}
 window-rule {
     match app-id=r#"^gnome-control-center$"#
     match app-id=r#"^pavucontrol$"#
