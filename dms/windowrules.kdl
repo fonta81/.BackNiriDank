@@ -8,7 +8,7 @@ window-rule {
 }
 
 // @id=wr_1796308051712941556 @name=spotify
-window-rule { //mteo
+window-rule {
     match app-id="^spotify$"
     opacity 0.87
     open-maximized true
@@ -16,10 +16,16 @@ window-rule { //mteo
 }
 
 // @id=wr_1796312622751256244 @name=com.mitchellh.ghostty
-window-rule { //mteo
+window-rule {
     match is-active=false
     match app-id="^com.mitchellh.ghostty$"
     opacity 0.85
+}
+
+// @id=wr_1796422489632371410 @name=codium
+window-rule {
+    match app-id="^codium$"
+    open-maximized-to-edges true
 }
 
 // @id=dms-window-opaque @name=DMS Window Opaque
