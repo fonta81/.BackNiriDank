@@ -15,13 +15,6 @@ window-rule {
     open-maximized-to-edges true
 }
 
-// @id=wr_1796312622751256244 @name=com.mitchellh.ghostty
-window-rule {
-    match is-active=false
-    match app-id="^com.mitchellh.ghostty$"
-    opacity 0.85
-}
-
 // @id=wr_1796422489632371410 @name=codium
 window-rule {
     match app-id="^codium$"
